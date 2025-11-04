@@ -28,7 +28,7 @@ Lexus,Japón,1989,Activa,Toyota Motor Corp.,Lujo/Premium,Híbrida/Gasolina,RX,82
 Plymouth,EE. UU.,1928,Desaparecida,Chrysler,Generalista,Gasolina,Barracuda,0,Detroit,"Marca histórica de Chrysler enfocada en el mercado de precio asequible."
 Saab,Suecia,1945,Desaparecida,Varias (último NEVS),Generalista,Gasolina Turbo,900, 0,Trollhättan,"Famosa por su innovación en seguridad aerodinámica y turboalimentación."
 Jeep,EE. UU.,1941,Activa,Stellantis,SUV/Todo Terreno,Gasolina/Híbrido,Wrangler, 1200000 ,Auburn Hills,"Pionero y líder mundial en vehículos todoterreno."
-Tesla,EE. UU.,2003,Activa,Tesla, Inc.,Eléctrico/Tecnológico,Eléctrica (EV),Model Y, 1800000,Austin,"Líder en innovación y producción de vehículos eléctricos."
+Tesla,EE. UU.,2003,Activa,Tesla Inc.,Eléctrico/Tecnológico,Eléctrica (EV),Model Y, 1800000,Austin,"Líder en innovación y producción de vehículos eléctricos."
 GMC,EE. UU.,1911,Activa,General Motors (GM),Pick-up/SUV Premium,Gasolina/Diésel,Sierra, 500000,Detroit,"Especializada en camiones y SUVs de lujo dentro de GM."
 Alfa Romeo,Italia,1910,Activa,Stellantis,Deportivo/Premium,Gasolina,Giulia, 60000,Turín,"Conocida por su diseño pasional e historia en la competición."
 Kia,Corea del Sur,1944,Activa,Hyundai Motor Group,Generalista,Gasolina/Eléctrico,Sportage, 3100000,Seúl,"Ha experimentado un rápido crecimiento gracias a su diseño y garantía."
@@ -39,4 +39,5 @@ Rolls-Royce,Reino Unido,1904,Activa,BMW Group,Ultra-Lujo,Gasolina V12,Phantom, 6
 Ferrari,Italia,1947,Activa,Independiente,Superdeportivo,Gasolina V8/V12,SF90, 14000,Maranello,"El fabricante de superdeportivos más famoso del mundo con una gran historia en F1."
 Lamborghini,Italia,1963,Activa,Grupo Volkswagen (Audi),Superdeportivo,Gasolina V10/V12,Huracán, 10000,Sant'Agata Bolognese,"Conocida por sus diseños extremos y su rivalidad con Ferrari."
 MINI,Reino Unido,1959 (Original),Activa,BMW Group,Generalista/Compacto,Gasolina/Eléctrico,Cooper, 300000,Múnich (Sede Corp.),"Famosa por su diseño compacto e icónico."
+
 
